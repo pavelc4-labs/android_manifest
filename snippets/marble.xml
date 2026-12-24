@@ -39,7 +39,6 @@
   <project path="hardware/dolby" name="platform_hardware_dolby" remote="nekoshirro" revision="refs/heads/6.6-dolby" />
 
   <!-- Platform forks carrying device-specific fixes -->
-  <remove-project name="PixelOS-AOSP/android_build_blueprint" />
   <remove-project name="platform/build/blueprint" />
   <remove-project name="PixelOS-AOSP/android_build_soong" />
   <remove-project name="platform/build/soong" />
