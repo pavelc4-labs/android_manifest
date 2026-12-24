@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- pavelc4-labs forks -->
+  <remote  name="labs"
+           fetch="https://github.com/pavelc4-labs"
+           revision="refs/heads/seventeen-qpr2" />
+
+  <!-- Dolby HAL -->
+  <remote  name="nekoshirro"
+           fetch="https://github.com/nekoshirro" />
+
+  <!-- Device trees -->
+  <project path="device/xiaomi/marble" name="android_device_xiaomi_marble" remote="labs" />
+  <project path="device/xiaomi/miuicamera-marble" name="android_device_xiaomi_miuicamera-marble" remote="labs" revision="refs/heads/lineage-24.0-6.6" />
+
+  <!-- Kernel -->
+  <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-kernel" name="android_kernel_xiaomi_marble-6.6" remote="labs" revision="refs/heads/lineage-24.0-6.6" />
+  <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-build" name="kernel_xiaomi_marble-build-6.6" remote="labs" revision="refs/heads/lineage-24.0-6.6" />
+  <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-devicetrees" name="android_kernel_xiaomi_marble-devicetrees-6.6" remote="labs" revision="refs/heads/lineage-24.0-6.6" />
+  <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-modules" name="android_kernel_xiaomi_marble-modules-6.6" remote="labs" revision="refs/heads/lineage-24.0-6.6" />
+
+  <!-- Vendor -->
+  <project path="vendor/xiaomi/marble" name="vendor_xiaomi_marble" remote="labs" />
+  <project path="vendor/xiaomi/miuicamera-marble" name="vendor_xiaomi_miuicamera-marble" remote="labs" revision="refs/heads/lineage-24.0-6.6" />
+
+  <!-- hardware/xiaomi -->
+  <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="labs" />
+
+  <!-- sm8450-6.6 HALs -->
+  <remove-project name="PixelOS-External/android_vendor_qcom_opensource_arpal-lx" />
+  <remove-project name="PixelOS-External/android_hardware_qcom_audio-ar" />
+  <remove-project name="PixelOS-External/android_hardware_qcom_display" />
+  <project path="hardware/qcom-caf/sm8450-6.6/audio/pal" name="android_vendor_qcom_opensource_arpal-lx" remote="labs" revision="refs/heads/lineage-24.0-caf-sm8450-6.6" />
+  <project path="hardware/qcom-caf/sm8450-6.6/audio/primary-hal" name="android_hardware_qcom_audio-ar" remote="labs" revision="refs/heads/lineage-24.0-caf-sm8450-6.6" />
+  <project path="hardware/qcom-caf/sm8450-6.6/display/hal" name="android_hardware_qcom_display" remote="labs" revision="refs/heads/lineage-24.0-caf-sm8450-6.6" />
+
+  <!-- Dolby -->
+  <project path="hardware/dolby" name="platform_hardware_dolby" remote="nekoshirro" revision="refs/heads/6.6-dolby" />
+
+  <!-- Platform forks carrying device-specific fixes -->
+  <remove-project name="PixelOS-AOSP/android_build_blueprint" />
+  <remove-project name="platform/build/blueprint" />
+  <remove-project name="PixelOS-AOSP/android_build_soong" />
+  <remove-project name="platform/build/soong" />
+  <remove-project name="PixelOS-AOSP/android_frameworks_base" />
+  <remove-project name="platform/frameworks/base" />
+  <remove-project name="PixelOS-AOSP/android_frameworks_native" />
+  <remove-project name="platform/frameworks/native" />
+  <remove-project name="PixelOS-AOSP/android_packages_apps_Settings" />
+  <remove-project name="platform/packages/apps/Settings" />
+  <project path="build/blueprint" name="android_build_blueprint" remote="labs" revision="refs/heads/main" />
+  <project path="build/soong" name="android_build_soong" remote="labs" groups="pdk,tradefed,sysui-studio" />
+  <project path="frameworks/base" name="android_frameworks_base" remote="labs" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
+  <project path="frameworks/native" name="android_frameworks_native" remote="labs" groups="pdk,sysui-studio" />
+  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="labs" groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
+
+</manifest>
