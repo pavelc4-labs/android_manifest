@@ -6,10 +6,6 @@
            fetch="https://github.com/pavelc4-labs"
            revision="refs/heads/seventeen-qpr2" />
 
-  <!-- Dolby HAL -->
-  <remote  name="nekoshirro"
-           fetch="https://github.com/nekoshirro" />
-
   <!-- Device trees -->
   <project path="device/xiaomi/marble" name="android_device_xiaomi_marble" remote="labs" />
   <project path="device/xiaomi/miuicamera-marble" name="android_device_xiaomi_miuicamera-marble" remote="labs" revision="refs/heads/lineage-24.0-6.6" />
@@ -36,7 +32,7 @@
   <project path="hardware/qcom-caf/sm8450-6.6/display/hal" name="android_hardware_qcom_display" remote="labs" revision="refs/heads/lineage-24.0-caf-sm8450-6.6" />
 
   <!-- Dolby -->
-  <project path="hardware/dolby" name="platform_hardware_dolby" remote="nekoshirro" revision="refs/heads/6.6-dolby" />
+  <project path="hardware/dolby" name="android_hardware_dolby" remote="labs" revision="refs/heads/6.6-dolby" />
 
   <!-- Platform forks carrying device-specific fixes -->
   <remove-project name="platform/build/blueprint" />
